@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copenhagen for Bri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, personal, practical — a hand-made guidebook from Lissi
+   IDEA: a little pocket guide with a Nyhavn postcard cover
+   PICTURE: harbour houses on the water across the top
+   COLOUR and TYPE: harbour blue, Nyhavn ochre/red/teal, coral accent; Fraunces + Outfit
+   LAYOUT: cover, section links, one reading column of cards */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#0d1a2e);--ink:light-dark(#10253d,#f2ead9);--soft:light-dark(#4a6178,#b7c3d3);--card:light-dark(#ffffff,#132440);--line:light-dark(#e4dccd,#22375a);--coral:#e8564a;--sea:light-dark(#2d6f93,#5fa3c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.cover{background:linear-gradient(180deg,#fbd3a6,#f8eedd);color:#10253d;text-align:center;padding:clamp(28px,5vw,56px) max(5vw,16px) 0}
+.cover h1{font:800 clamp(34px,7vw,56px)/1.05 Fraunces,Georgia,serif;margin:0 0 8px;text-wrap:balance}
+.cover p{margin:0 auto 18px;max-width:560px;color:#3c5168;font-size:17px}
+.cover svg{display:block;width:100%;max-width:900px;height:auto;margin:0 auto}
+.back{display:inline-block;margin-bottom:14px;color:#10253d;font-weight:600;text-decoration:none;border-bottom:2px solid var(--coral)}
+</style>
+<header class="cover">
+  <a class="back" href="./">← back to the countdown</a>
+  <h1>Copenhagen for Bri</h1>
+  <p>Everything you need for your first time in Europe, from your favourite local. 1–15 March 2027.</p>
+  <svg viewBox="0 0 800 160" aria-hidden="true">
+    <g id="houses"></g>
+    <rect y="140" width="800" height="20" fill="#2d6f93"/>
+  </svg>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);scrollbar-width:none}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px}
+.nav a:focus-visible,.nav a:hover{border-color:var(--coral)}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav" aria-label="Sections">
+  <a href="#arrive">Arriving</a><a href="#plan">Our plan</a><a href="#friends">My people</a><a href="#pack">Packing</a><a href="#words">Danish words</a><a href="#eat">Eat</a><a href="#see">See</a><a href="#home">My neighbourhood</a><a href="#rules">Unwritten rules</a><a href="#help">Help</a>
+</nav>
+
+<style>
+main{max-width:760px;margin:0 auto;padding:8px max(5vw,16px) 56px}
+section{margin-top:40px}
+h2{font:800 clamp(26px,4.5vw,34px)/1.1 Fraunces,Georgia,serif;margin:0 0 6px;text-wrap:balance}
+.lead{color:var(--soft);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:12px}
+.card h3{font:600 19px/1.3 Fraunces,Georgia,serif;margin:0 0 4px}
+.card p{margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.grid .card{margin:0}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--coral);margin-bottom:4px}
+</style>
+<main>
+
+<section id="arrive">
+  <h2>Landing at Kastrup</h2>
+  <p class="lead">You land at 9:10 on Monday 1 March. I'll be waiting at arrivals in Terminal 3.</p>
+  <div class="card"><h3>Airport to home in about 15 minutes</h3><p>Home is right by Bella Center, so it's a short trip. We take the train from the airport to Ørestad station, just a few minutes, then switch to the M1 metro for one stop to Bella Center. The metro runs all day and night, every few minutes, and the centre is about 10 minutes away on the same line.</p></div>
+  <div class="card"><h3>Money</h3><p>Denmark uses Danish kroner (DKK), not euros. You'll almost never need cash, since cards and Apple Pay work everywhere, even for a coffee. Tipping isn't expected because service is included. On our trips you'll need Swedish kronor (SEK) in Sweden and euros in Germany, but cards work there too.</p></div>
+  <div class="card"><h3>Before you fly</h3><p>Check the official ETIAS site a few weeks before your flight for the current entry rules for Americans. Bring your passport on the Sweden trip, as there can be ID checks at the border.</p></div>
+  <div class="card"><h3>Your phone</h3><p>Check whether your US plan covers roaming in Denmark, or get an eSIM before you fly. There's free Wi‑Fi at home, in cafés and on most trains.</p></div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--coral);margin-left:8px}
+.tl li{position:relative;padding:0 0 18px 22px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--coral)}
+.tl .d{display:block;font-weight:600;white-space:nowrap}
+.tl .t{color:var(--soft)}
+</style>
+<section id="plan">
+  <h2>Our two weeks</h2>
+  <p class="lead">Day by day, from our itinerary. Question marks mean not decided yet.</p>
+  <ol class="tl">
+    <li><span class="d">Mon 1 March</span><span class="t">Arrival day! I pick you up at Kastrup at 9:10. Afternoon sunset walk around Nyhavn, then dinner.</span></li>
+    <li><span class="d">Tue 2 March</span><span class="t">Lazy day so you can adjust. Maybe the food market, the King's Garden, the city centre, and dinner at home.</span></li>
+    <li><span class="d">Wed 3 March</span><span class="t">Changing of the guard at Amalienborg at 12:00. Maybe Christianshavn, the canals, a boat tour and Our Saviour's Church.</span></li>
+    <li><span class="d">Thu 4 March</span><span class="t">Sweden day trip? Lund and Malmö. Bring your passport.</span></li>
+    <li><span class="d">Fri 5 March</span><span class="t">My parents arrive</span></li>
+    <li><span class="d">Sat 6 March</span><span class="t">Open</span></li>
+    <li><span class="d">Sun 7 March</span><span class="t">My birthday! A musical and dinner with my parents.</span></li>
+    <li><span class="d">Mon 8 March</span><span class="t">Our anniversary ♥ Dinner at a nice Italian place (still to be found).</span></li>
+    <li><span class="d">Tue 9 March</span><span class="t">Open</span></li>
+    <li><span class="d">Wed 10 March</span><span class="t">My parents leave</span></li>
+    <li><span class="d">11–12 March</span><span class="t">Hamburg overnight?</span></li>
+    <li><span class="d">13–14 March</span><span class="t">Open weekend</span></li>
+    <li><span class="d">Mon 15 March</span><span class="t">You fly home (sad face)</span></li>
+  </ol>
+
+  <h3 style="font:600 22px/1.3 Fraunces,Georgia,serif;margin:28px 0 4px">Ideas to fit in</h3>
+  <p class="lead">Tick them off as we do them.</p>
+  <ul class="check" id="ideas"></ul>
+
+  <div class="card" style="margin-top:16px"><span class="tag">Budget</span><h3>About $1,200 max for both of us</h3><p>That covers the two weeks: trips, eating out and groceries. The Sweden trip is around $120 and Hamburg around $350–400.</p></div>
+</section>
+
+<style>
+.friends{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.friend{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.av{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 20px/1 Fraunces,Georgia,serif}
+.friend h3{font:600 19px/1.25 Fraunces,Georgia,serif;margin:0 0 2px}
+.from{display:block;font-size:14px;font-weight:600;color:var(--coral);margin-bottom:4px}
+.friend p{margin:0;color:var(--soft)}
+@media(max-width:600px){.friends{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="friends">
+  <h2>My people</h2>
+  <p class="lead">My closest friends here, so you know who's who before you meet them.</p>
+  <div class="friends" id="friendlist"></div>
+</section>
+
+<style>
+.check{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.check label{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;min-height:44px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--coral);flex:none}
+.check input:checked+span{text-decoration:line-through;color:var(--soft)}
+@media(max-width:600px){.check{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pack">
+  <h2>What to pack</h2>
+  <p class="lead">Copenhagen in March is cold, windy and often grey, usually somewhere around 0–6 °C (32–43 °F). It can rain, and now and then it snows. Tick things off as you pack.</p>
+  <ul class="check" id="packlist"></ul>
+</section>
+
+<style>
+.words{width:100%;border-collapse:collapse;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.words th,.words td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.words th{font-size:14px;color:var(--soft);font-weight:600}
+.words td:first-child{font-weight:600;white-space:nowrap}
+.words tr:last-child td{border-bottom:0}
+.say{color:var(--sea);font-style:italic}
+@media(max-width:600px){.words{font-size:15px}.words thead{display:none}.words tr{display:grid;padding:10px 14px;border-bottom:1px solid var(--line)}.words td{border:0;padding:2px 0}}
+</style>
+<section id="words">
+  <h2>Danish words worth knowing</h2>
+  <p class="lead">Everyone speaks great English, but these will make people smile. Pronunciations are rough, because Danish is famously hard to say.</p>
+  <table class="words">
+    <thead><tr><th>Danish</th><th>Sounds like</th><th>Means</th></tr></thead>
+    <tbody id="wordlist"></tbody>
+  </table>
+</section>
+
+<section id="eat">
+  <h2>What to eat</h2>
+  <p class="lead">The Danish things you have to try while you're here.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Lunch</span><h3>Smørrebrød</h3><p>Open sandwiches on dark rye bread, topped with things like egg and shrimp, roast beef, or pickled herring. You eat them with a knife and fork.</p></div>
+    <div class="card"><span class="tag">Bakery</span><h3>Kanelsnegl</h3><p>A "cinnamon snail" pastry. Every bakery has them, and they're the best breakfast. Also try a fastelavnsbolle if they're still around from carnival season.</p></div>
+    <div class="card"><span class="tag">Street food</span><h3>A pølse</h3><p>A Danish hot dog from a pølsevogn (sausage cart), with remoulade, crispy onions and pickles. Very different from home.</p></div>
+    <div class="card"><span class="tag">Market</span><h3>Torvehallerne</h3><p>Two glass food halls by Nørreport, perfect for grazing on coffee, smørrebrød and pastries.</p></div>
+  </div>
+</section>
+
+<section id="see">
+  <h2>Things to see</h2>
+  <p class="lead">My shortlist. Remember that many museums close on Mondays.</p>
+  <div class="grid">
+    <div class="card"><h3>Nyhavn</h3><p>The colourful harbour houses from every postcard. Touristy, but you have to see it once.</p></div>
+    <div class="card"><h3>Rosenborg Castle</h3><p>A little Renaissance castle with the crown jewels in the basement, inside the King's Garden.</p></div>
+    <div class="card"><h3>The Round Tower</h3><p>A 17th-century tower you walk up on a spiral ramp, not stairs, with a great view over the rooftops.</p></div>
+    <div class="card"><h3>Christianshavn</h3><p>Canals, houseboats and the twisting spire of Vor Frelsers Kirke, a few stops up the M1 from home.</p></div>
+    <div class="card"><h3>Christiania</h3><p>The free town, with colourful houses and lakeside paths. Don't take photos on the main street (Pusher Street).</p></div>
+    <div class="card"><h3>Changing of the guard</h3><p>At Amalienborg, the royal palace, every day at 12:00. The guards march there through the city first.</p></div>
+    <div class="card"><h3>The Beauty and the Beast library</h3><p>The grand library hall at Christiansborg Palace, about 90 DKK ($13) each.</p></div>
+    <div class="card"><h3>Frederiksborg Castle</h3><p>A fairy-tale castle on a lake, home to the Museum of National History. About 105 DKK ($15) each.</p></div>
+    <div class="card"><h3>Kronborg in Helsingør</h3><p>The castle that inspired Shakespeare's Hamlet, an easy train ride up the coast.</p></div>
+    <div class="card"><h3>A harbour boat tour</h3><p>The easiest way to see the whole city from the water. Bring your warmest layers.</p></div>
+  </div>
+</section>
+
+<section id="home">
+  <h2>My neighbourhood: Bella Center</h2>
+  <p class="lead">Where you'll be living for two weeks, in Ørestad, the newest part of the city.</p>
+  <div class="card"><h3>Wild nature next door</h3><p>Kalvebod Fælled starts right at the edge of Ørestad. It's a huge open nature area with wide skies and grazing cows, nice for a windy walk.</p></div>
+  <div class="card"><h3>Wild buildings too</h3><p>Ørestad is full of modern architecture, like the leaning towers of the Bella Sky hotel and 8‑Tallet, a figure-eight apartment block with a path you can walk up.</p></div>
+  <div class="card"><h3>Field's</h3><p>One of Denmark's biggest shopping centres, by Ørestad station, for rainy days or anything you forgot to pack.</p></div>
+</section>
+
+<section id="rules">
+  <h2>Unwritten rules</h2>
+  <p class="lead">So you blend in like a local.</p>
+  <div class="card"><h3>Never walk in the bike lane</h3><p>Bikes are everywhere and they move fast. Look both ways before stepping off the curb, and listen for bells.</p></div>
+  <div class="card"><h3>Wait for the green man</h3><p>Danes don't jaywalk, even on an empty street.</p></div>
+  <div class="card"><h3>Quiet on the train</h3><p>People keep their voices low on public transport. Some carriages are marked as quiet zones.</p></div>
+  <div class="card"><h3>Tap water is great</h3><p>No need to buy bottled water. Restaurants will bring you tap water if you ask.</p></div>
+  <div class="card"><h3>Hygge is real</h3><p>Candles, blankets, warm drinks, good company. You'll get it the moment you're here.</p></div>
+</section>
+
+<section id="help">
+  <h2>If you need help</h2>
+  <p class="lead">Keep this in your phone, just in case.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Emergency</span><h3>Call 112</h3><p>Police, ambulance and fire, anywhere in Europe.</p></div>
+    <div class="card"><span class="tag">Plugs</span><h3>Bring an adapter</h3><p>Denmark uses European plugs and 230 V. Most phone and laptop chargers handle that, but check hair tools.</p></div>
+  </div>
+</section>
+
+</main>
+
+<style>
+footer{text-align:center;padding:24px 16px 48px;color:var(--soft)}
+footer b{color:var(--coral)}
+</style>
+<footer>Made with love by Lissi <b>♥</b> See you soon.</footer>
+
+<script>
+{
+  const houses=[["#e9a23b",70,110],["#c8452f",60,125],["#2f8c8a",66,100],["#f2c94c",58,130],["#3d6fb6",64,112],["#d9603f",56,122],["#6aa36f",68,104],["#e9a23b",60,128],["#b8443c",62,108],["#2f8c8a",64,124],["#f2c94c",60,100],["#c8452f",62,118]];
+  let x=0,out="";
+  for(const [c,w,h] of houses){
+    const y=140-h;
+    out+=`<g transform="translate(${x} ${y})"><rect width="${w}" height="${h}" fill="${c}"/><rect x="${w-8}" width="8" height="${h}" fill="#0000001a"/><path d="M0 0L${w/2} -22L${w} 0z" fill="#5b2a1e"/>`;
+    for(let r=0;r<Math.floor((h-24)/30);r++)for(let k=0;k<2;k++)out+=`<rect x="${w/2-20+k*26}" y="${12+r*30}" width="12" height="16" rx="2" fill="#fff6e0"/>`;
+    out+=`</g>`;x+=w+2;
+  }
+  document.getElementById("houses").innerHTML=out;
+
+  const pack=["Warm winter coat","Waterproof jacket or shell","Hat, scarf and gloves","Comfy waterproof shoes for walking","Layers: sweaters and long sleeves","Plug adapter (European type)","Passport","Something nice for anniversary dinner","Outfit for the musical","Lip balm and hand cream (the wind is dry)","Small backpack for day trips","Your favourite snacks for the flight"];
+  let saved={};try{saved=JSON.parse(localStorage.getItem("bri-pack")||"{}")}catch(e){}
+  const pl=document.getElementById("packlist");
+  pl.innerHTML=pack.map((p,i)=>`<li><label><input type="checkbox" data-i="${i}" ${saved[i]?"checked":""}><span>${p}</span></label></li>`).join("");
+  pl.addEventListener("change",e=>{const i=e.target.dataset.i;saved[i]=e.target.checked;try{localStorage.setItem("bri-pack",JSON.stringify(saved))}catch(err){}});
+
+  const ideas=["Sweden day trip (Lund and/or Malmö)","Overnight in Hamburg","Helsingør castle (inspired Shakespeare!)","Cook dinner for my parents","Double date with Malena and Lenny at their place","Double date with Payton and Luke (2, 13 or 14 March)","Hang out with Jonna and Sofie","The Beauty and the Beast library at Christiansborg","Go to a photobooth!","Get magnets for our future fridge","National history museum at Frederiksborg Castle"];
+  let done={};try{done=JSON.parse(localStorage.getItem("bri-ideas")||"{}")}catch(e){}
+  const il=document.getElementById("ideas");
+  il.innerHTML=ideas.map((p,i)=>`<li><label><input type="checkbox" data-i="${i}" ${done[i]?"checked":""}><span>${p}</span></label></li>`).join("");
+  il.addEventListener("change",e=>{done[e.target.dataset.i]=e.target.checked;try{localStorage.setItem("bri-ideas",JSON.stringify(done))}catch(err){}});
+
+  const friends=[
+    ["P","#2f8c8a","Payton & Luke","Florida, USA","A couple. We're planning a double date with them on 2, 13 or 14 March."],
+    ["S","#c8452f","Sofie & Jack","Denmark and California","Sofie is Danish but lived in the US for 7 years. Her boyfriend Jack is from California. We'll hang out with Sofie and Jonna."],
+    ["J","#3d6fb6","Jonna","Sweden","Swedish, and part of the hangout with Sofie."],
+    ["C","#e9a23b","Cata & Joaco","Argentina","Catalina, who everyone calls Cata, and her boyfriend Joaco."],
+    ["M","#6aa36f","Malena & Lenny","Hamburg, Germany","Malena is from Hamburg. We're having a double date with her and her boyfriend Lenny at their place."]
+  ];
+  document.getElementById("friendlist").innerHTML=friends.map(([a,c,n,f,t])=>`<div class="friend"><div class="av" style="background:${c}">${a}</div><div><h3>${n}</h3><span class="from">${f}</span><p>${t}</p></div></div>`).join("");
+
+  const words=[["Hej","hi","Hi"],["Hej hej","hi hi","Bye (yes, really)"],["Tak","tack","Thank you"],["Tusind tak","TOO-sin tack","Thanks a lot"],["Undskyld","UN-skool","Sorry / excuse me"],["Ja / Nej","ya / nye","Yes / No"],["Skål!","skoal","Cheers!"],["Hyggeligt","HOO-guh-lee","Cosy, lovely"],["Jeg elsker dig","yai EL-sker die","I love you"]];
+  document.getElementById("wordlist").innerHTML=words.map(([d,s,m])=>`<tr><td>${d}</td><td class="say">${s}</td><td>${m}</td></tr>`).join("");
+}
+</script>
+</body>
+</html>
